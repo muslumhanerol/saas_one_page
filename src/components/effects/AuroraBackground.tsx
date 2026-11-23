@@ -13,13 +13,21 @@ export function AuroraBackground(){
             {/* Orb 2 - indigo */}
 
             <div className="absolute top-[10%] right-[-5%] w-150 h-150 rounded-full opacity-25" style={{
-                background:'radial-gradient(circle, rgba(99,102,241,0,0.0) 0%, rgba(99,102,241,0.2) 50%, transparent 70%)',
+                background:'radial-gradient(circle, rgba(99,102,241,0.8) 0%, rgba(99,102,241,0.2) 50%, transparent 70%)',
                 filter:'blur(100px)',
                 animation: 'aurora-2 18s ease-in-out infinite',
                 willChange: 'transform', 
             }}/>
 
             {/* Orb 3 - purple */}
+
+            <div className="absolute bottom-[-10%] left-[30%] w-200 h-200 rounded-full opacity-20" style={{
+                 background:'radial-gradient(circle, rgba(168,85,247,0.7) 0%, rgba(168,85,247,0.1) 50%, transparent 70%)',
+                filter:'blur(120px)',
+                animation: 'aurora-3 s ease-in-out infinite',
+                willChange: 'transform', 
+                
+            }}/>
 
         </div>
     )
