@@ -11,6 +11,10 @@ export function AuroraBackground(){
 
             {/* Orb 2 - indigo */}
 
+            <div className="absolute top-[10%] right-[-5%] w-150 h-150 rounded-full opacity-25" style={{
+                background:
+            }}></div>
+
         </div>
     )
 }
