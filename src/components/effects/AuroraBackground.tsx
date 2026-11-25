@@ -24,15 +24,20 @@ export function AuroraBackground(){
             <div className="absolute bottom-[-10%] left-[30%] w-200 h-200 rounded-full opacity-20" style={{
                  background:'radial-gradient(circle, rgba(168,85,247,0.7) 0%, rgba(168,85,247,0.1) 50%, transparent 70%)',
                 filter:'blur(120px)',
-                animation: 'aurora-3 s ease-in-out infinite',
+                animation: 'aurora-3 22s ease-in-out infinite',
                 willChange: 'transform',
                 
             }}/>
 
             {/* Orb 4 - accent */}
-            <div className="absolute top-[40%] left-[-10%] w-125">
+            <div className="absolute top-[40%] left-[-10%] w-125 h-125 rounded-full opacity-15" style={{
+                background:'radial-gradient(circle, rgba(59,130,246,0.6) 0%, rgba(59,130,246,0.1) 50%, transparent 70%)',
+                filter:'blur(90px)',
+                animation: 'aurora-1 26s ease-in-out infinite reverse',
+                willChange: 'transform',
 
-            </div>
+            }}/>
+            
 
         </div>
     )
