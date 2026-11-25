@@ -25,9 +25,14 @@ export function AuroraBackground(){
                  background:'radial-gradient(circle, rgba(168,85,247,0.7) 0%, rgba(168,85,247,0.1) 50%, transparent 70%)',
                 filter:'blur(120px)',
                 animation: 'aurora-3 s ease-in-out infinite',
-                willChange: 'transform', 
+                willChange: 'transform',
                 
             }}/>
+
+            {/* Orb 4 - accent */}
+            <div className="absolute top-[40%] left-[-10%] w-125">
+
+            </div>
 
         </div>
     )
