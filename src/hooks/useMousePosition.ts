@@ -16,8 +16,15 @@ export function useMousePosition() {
     const handleMouseMove = useCallback((e: MouseEvent) =>{
         if (refId.current !== null) cancelAnimationFrame(refId.current);
         refId.current = requestAnimationFrame(() => {
-            
-        })
-    })
+            setPosition({ x: e.clientX, y: e.clientY });
+            setNormalised({
+                x: e.clientX / window.innerWidth - 0.5,
+                y: e.clientY / window.innerHeight - 0.5,
+
+            });
+        });
+    }, []);
+
+    
 
 }
