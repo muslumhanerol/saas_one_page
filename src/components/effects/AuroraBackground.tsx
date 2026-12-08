@@ -36,8 +36,7 @@ export function AuroraBackground(){
                 animation: 'aurora-1 26s ease-in-out infinite reverse',
                 willChange: 'transform',
 
-            }}/>
-            
+            }}/>            
 
         </div>
     );

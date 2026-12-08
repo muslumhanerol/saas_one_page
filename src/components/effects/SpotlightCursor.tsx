@@ -1,6 +1,5 @@
 import { useEffect, useRef } from "react";
 import {useMousePosition} from "../../hooks/useMousePosition";
-import { div } from "framer-motion/client";
 
 export function SpotlightCursor(){
     const {position} = useMousePosition();
