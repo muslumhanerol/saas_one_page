@@ -19,8 +19,16 @@ export function useMagnet() {
             const cx = rect.left + rect.width / 2;
             const cy = rect.top + rect.height / 2;
             x.set((e.clientX - cx) * STRENGTH);
-        }
-    )
+            y.set((e.clientY - cy) * STRENGTH);
 
+        },
+        [x, y]
+    );
 
+    const handleMouseLeave = useCallback(() => {
+        x.set(0);
+        y.set(0);
+    }, [x, y]);
+
+    return {ref, x, y, handleMouseMove, handleMouseLeave};
 }
