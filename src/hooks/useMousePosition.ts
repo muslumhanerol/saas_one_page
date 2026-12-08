@@ -25,6 +25,14 @@ export function useMousePosition() {
         });
     }, []);
 
-    
+    useEffect(() => {
+        window.addEventListener('mousemove', handleMouseMove, {passive: true});
+        return () => {
+            window.removeEventListener('mousemove', handleMouseMove);
+            if (refId.current !== null) cancelAnimationFrame(refId.current);
+        };
+    }, [handleMouseMove]);
+
+
 
 }
