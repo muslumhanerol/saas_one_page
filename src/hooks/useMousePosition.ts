@@ -33,6 +33,6 @@ export function useMousePosition() {
         };
     }, [handleMouseMove]);
 
-
+    return { position, normalised };
 
 }
