@@ -1,3 +1,4 @@
+import { WifiSync } from "lucide-react";
 import { useState, useEffect } from "react";
 
 /** 
@@ -13,5 +14,28 @@ export function useScrollProgress(): number {
             const docHeight = document.documentElement.scrollHeight = window.innerHeight;
             setProgress(docHeight > 0 ? scrollTop / docHeight : 0);
         };
+
+        window.addEventListener('scroll', updateProgress, {passive: true});
+        updateProgress();
+
+        return () => window.removeEventListener('scroll', updateProgress);
+    }, []);
+
+    return progress;
+}
+
+/**
+ * 
+ */
+
+export function useScrollDirection() {
+    const [scrollY, setScrollY] = useState(0);
+    const [direction, setDirection] = useState<'up' | 'down'>('up');
+    const lastScrollY = {current: 0 };
+
+    useEffect(() => {
+        const handleScroll = () => {
+            
+        }
     })
 }
